@@ -1,0 +1,5 @@
+# Gentle Introduction to JavaScript TDD Summary
+
+TDD(Test Driven Development) makes you think and conceptualize how to write the code you need, makes debugging easier and can be fun. Writing tests before you actually write your application’s  code, it involves a couple steps. First you want to make sure your test fails, after that you want to write the code to pass your test, then refactor your code making sure it still passes.
+Testing asynchronous network(AJAX) calls is more complicated and tricky, first, to be able to test an API call you need access to the network. The network requests break the normal asynchronous flow of the code, and the result from the call can change, making testing difficult. A way to work around those issues is by using a stub, which is 
+a piece of code that has the same API and behavior as the ‘real’ code, but with much reduced functionality. Usually this means returning static data instead of interacting with some external resource. A stub can replace almost anything
