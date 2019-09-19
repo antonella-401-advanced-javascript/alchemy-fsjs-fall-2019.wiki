@@ -1,0 +1,5 @@
+# Linked Lists
+A sequence of Nodes that are connected/linked to each other. The most defining feature of a Linked List is that each Node references the next Node in the link. Linked lists don’t need to take up a single block of memory; instead, the memory that they use can be scattered throughout. linked lists are dynamic data structures, which is a structure that can shrink and grow in memory. It doesn’t need a set amount of memory to be allocated in order to exist, and its size and shape can change, and the amount of memory it needs can change as well. When traversing a linked list, you are not able to use a foreach or for loop, the best way to approach a traversal is through the use of a while() loop. 
+
+# Big O Notation
+A way of evaluating the performance of an algorithm, its a way to express the amount of time that a function, action, or algorithm takes to run based on how many elements we pass to that function.
