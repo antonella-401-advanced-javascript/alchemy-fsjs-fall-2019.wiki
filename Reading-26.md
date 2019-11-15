@@ -1,1 +1,8 @@
-# Redux Middleware
+# React Redux Hooks
+
+React's new "hooks" APIs give function components the ability to use local component state, execute side effects, and more. React Redux now offers a set of hook APIs as an alternative to the existing connect() Higher Order Component. These APIs allow you to subscribe to the Redux store and dispatch actions, without having to wrap your components in connect(). The selector is approximately equivalent to the mapStateToProps argument to connect conceptually. The selector will be called with the entire Redux store state as its only argument. The selector will be run whenever the function component renders. useSelector() will also subscribe to the Redux store, and run your selector whenever an action is dispatched. However, there are some differences between the selectors passed to useSelector() and a mapState function:
+* The selector may return any value as a result, not just an object. The return value of the selector will be used as the return value of the useSelector() hook.
+* When an action is dispatched, useSelector() will do a reference comparison of the previous selector result value and the current result value. If they are different, the component will be forced to re-render. If they are the same, the component will not re-render.
+* The selector function does not receive an ownProps argument. However, props can be used through closure or by using a curried selector.
+* Extra care must be taken when using memoizing selectors.
+* useSelector() uses strict === reference equality checks by default, not shallow equality.
